@@ -9,7 +9,7 @@ Built as part of the Unified Mentor internship.
 - Live site: <https://utsav-darshan-eight.vercel.app>
 - Backend health check: <https://utsav-darshan-api.onrender.com>/api/health
 - GitHub repository: <https://github.com/sruthi28021998/utsav-darshan.git>
-- Demo video: <your-video-link>
+- Demo video: <https://drive.google.com/file/d/1rL9CiSFeB7UvNQZkh2OqFFUQtSmKGTgd/view?usp=sharing>
 
 > The backend runs on a free Render plan, so the first load can take up to a minute.
 
