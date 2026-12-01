@@ -34,7 +34,7 @@ export default function EventDetail() {
   return (
     <div className="bg-white rounded-lg shadow p-4">
       {cancelled && <div className="bg-red-50 text-red-700 p-3 rounded mb-3">This event has been cancelled by the organizer.</div>}
-      {ev.poster && <img src={assetUrl(ev.poster)} alt={ev.name} className="w-full max-h-80 object-cover rounded mb-3" />}
+      {ev.poster && <img src={assetUrl(ev.poster)} alt={ev.name} onError={(e) => (e.target.style.display = "none")} className="w-full max-h-80 object-cover rounded mb-3" />}
       <h1 className="text-2xl font-bold">{ev.name}</h1>
       <p className="text-gray-600">{ev.category} • {ev.city}{ev.state && `, ${ev.state}`}</p>
       <p className="text-sm">{new Date(ev.startDate).toDateString()} – {new Date(ev.endDate).toDateString()}</p>
