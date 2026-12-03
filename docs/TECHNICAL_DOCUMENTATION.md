@@ -24,7 +24,8 @@ utsav-darshan/
 │   ├── routes/        auth, events, admin, categories, reports
 │   ├── utils/         log.js
 │   ├── server.js
-│   └── seedAdmin.js
+│   ├── seedAdmin.js
+│   └── seedEvents.js
 ├── client/
 │   └── src/
 │       ├── components/  Navbar, EventCard, CalendarView, MapPicker
@@ -42,6 +43,7 @@ Prerequisites: Node.js 18 or later, npm, a MongoDB Atlas account (or local Mongo
 cd server
 npm install
 npm run seed
+npm run seed:events
 npm run dev
 
 cd client
@@ -49,6 +51,8 @@ npm install
 npm run dev
 ```
 Frontend: http://localhost:5173. Backend: http://localhost:5000.
+
+`npm run seed` creates the admin account. `npm run seed:events` adds sample approved events.
 
 ## 5. Environment Variables
 
@@ -174,7 +178,7 @@ All admin routes require an admin token.
 Manual test cases cover registration, login, validation, event submission, upload limits, admin approval, search, calendar views, edit, cancel, reports, categories and the admin dashboard. See the project report, section 13.
 
 ## 14. Known Limitations
-- Poster files are stored on the server disk and can be erased when a free hosting instance restarts.
+- Poster files are stored on the server disk and can be erased when a free hosting instance restarts. The event card shows a placeholder when a poster is missing.
 - The save feature is a counter, not a per-user list.
 - English only, with no password reset or email notifications.
 
